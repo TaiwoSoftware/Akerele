@@ -215,7 +215,7 @@ export default function Home() {
       {/* Hero */}
       <section
         id="home"
-        className="relative z-10 mx-auto flex min-h-[calc(100vh-100px)] max-w-[1500px] flex-col justify-center px-6 pb-24 pt-16 md:px-12 lg:px-20"
+        className="relative z-10 mx-auto flex min-h-[calc(100vh-100px)] max-w-375 flex-col justify-center px-6 pb-24 pt-16 md:px-12 lg:px-20"
       >
         <div className="max-w-5xl">
           <div className="hero-label mb-9 flex items-center gap-3">
