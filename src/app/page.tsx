@@ -167,7 +167,7 @@ export default function Home() {
         }`}
       >
         <div className="absolute left-8 top-28 flex items-center gap-3">
-          <span className="h-[2px] w-8 bg-[#ff6b35]" />
+          <span className="h-0.5 w-8 bg-[#ff6b35]" />
           <span className="text-xs uppercase tracking-[0.3em] text-neutral-500">
             Navigation
           </span>
